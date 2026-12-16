@@ -1,0 +1,206 @@
+[
+  {
+    "id": "play_italian_3",
+    "level": "Fácil",
+    "type": "play_opening",
+    "title": "Abertura Italiana",
+    "description": "Jogue a Abertura Italiana 3 vezes neste mês.",
+    "params": { "openingId": "italian" },
+    "target": 3,
+    "reward": 1,
+    "study": {
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4"],
+      "orientation": "w",
+      "importance": "O bispo em c4 mira diretamente o ponto mais fraco do campo preto (f7), defendido apenas pelo rei no início. Ao mesmo tempo, libera o roque curto rapidamente.",
+      "whenToUse": "Use de brancas após 1.e4 e5 2.Nf3 Nc6 quando quiser um jogo clássico, aberto e com ataque rápido ao centro e à ala do rei.",
+      "keyIdea": "Desenvolva c3 + d4 para dominar o centro ou jogue d3 para uma pressão posicional segura."
+    }
+  },
+  {
+    "id": "play_london_3",
+    "level": "Fácil",
+    "type": "play_opening",
+    "title": "Sistema Londres",
+    "description": "Jogue o Sistema Londres 3 vezes neste mês.",
+    "params": { "openingId": "london" },
+    "target": 3,
+    "reward": 1,
+    "study": {
+      "moves": ["d4", "d5", "Nf3", "Nf6", "Bf4"],
+      "orientation": "w",
+      "importance": "Cria uma estrutura de peões em pirâmide (c3-d4-e3) muito sólida, enquanto o bispo de casas escuras sai antes de fechar a diagonal com e3.",
+      "whenToUse": "Ideal de brancas contra quase qualquer resposta a 1.d4 quando você quer evitar teoria pesada e jogar um meio-jogo confortável.",
+      "keyIdea": "Controle a casa e5 com Ne5 e sustente o bispo em f4 recuando para g3 se atacado."
+    }
+  },
+  {
+    "id": "play_caro_kann_2",
+    "level": "Fácil",
+    "type": "play_opening_as_color",
+    "title": "Muralha Caro-Kann",
+    "description": "Jogue a Defesa Caro-Kann de pretas 2 vezes.",
+    "params": { "openingId": "caro_kann", "color": "black" },
+    "target": 2,
+    "reward": 1,
+    "study": {
+      "moves": ["e4", "c6", "d4", "d5"],
+      "orientation": "b",
+      "importance": "Prepara o avanço 2...d5 com apoio do peão de c6, mantendo a diagonal do bispo de c8 livre para sair antes de ...e6 — evitando o bispo preso típico da Francesa.",
+      "whenToUse": "Use de pretas contra 1.e4 quando quiser uma defesa sólida, com poucos pontos fracos e finais favoráveis.",
+      "keyIdea": "Desenvolva o bispo para f5 ou g4 antes de jogar ...e6 e dispute o centro com ...c5."
+    }
+  },
+  {
+    "id": "analyze_3_games",
+    "level": "Fácil",
+    "type": "analyze_games",
+    "title": "Revisão consistente",
+    "description": "Analise 3 partidas neste mês.",
+    "params": {},
+    "target": 3,
+    "reward": 1,
+    "study": {
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4", "Nf6", "O-O"],
+      "orientation": "w",
+      "importance": "Analisar suas próprias partidas revela onde a avaliação virou: imprecisões na abertura ou capivaradas táticas no meio-jogo que passam despercebidas no relógio.",
+      "whenToUse": "Sempre após terminar uma sessão no chess.com, especialmente em derrotas ou partidas em que você sentiu dúvida em um lance crítico.",
+      "keyIdea": "Foque nos 2 ou 3 lances com maior perda de chance de vitória (win_loss) antes de decorar variantes longas."
+    }
+  },
+  {
+    "id": "play_sicilian_2",
+    "level": "Fácil",
+    "type": "play_opening_as_color",
+    "title": "Defesa Siciliana",
+    "description": "Jogue a Defesa Siciliana de pretas 2 vezes.",
+    "params": { "openingId": "sicilian", "color": "black" },
+    "target": 2,
+    "reward": 1,
+    "study": {
+      "moves": ["e4", "c5", "Nf3", "d6", "d4", "cxd4", "Nxd4"],
+      "orientation": "b",
+      "importance": "Rompe a simetria logo no lance 1, trocando um peão lateral (c) por um peão central (d) das brancas. Isso garante maioria central e coluna c semiaberta para contra-ataque.",
+      "whenToUse": "Use de pretas contra 1.e4 quando quiser lutar pela vitória desde o início com posições assimétricas e dinâmicas.",
+      "keyIdea": "Pressione pela coluna c com ...Rc8 e ...Nc6 e nunca deixe as brancas consolidarem o centro sem contestar."
+    }
+  },
+  {
+    "id": "kings_gambit_seq_2",
+    "level": "Médio",
+    "type": "play_move_sequence",
+    "title": "Gambito do Rei",
+    "description": "Jogue 1.e4 e5 2.f4 em 2 partidas.",
+    "params": { "moves": ["e4", "e5", "f4"] },
+    "target": 2,
+    "reward": 2,
+    "study": {
+      "moves": ["e4", "e5", "f4", "exf4", "Nf3"],
+      "orientation": "w",
+      "importance": "Oferece o peão de f4 para desviar o peão preto de e5, abrindo a coluna f após o roque e permitindo domínio central com d4.",
+      "whenToUse": "Use de brancas após 1.e4 e5 quando quiser tirar o adversário da zona de conforto e criar ataques diretos contra f7.",
+      "keyIdea": "Jogue Nf3 para impedir ...Qh4+ e ocupe o centro rapidamente com d4 e Bc4."
+    }
+  },
+  {
+    "id": "queens_gambit_seq_3",
+    "level": "Médio",
+    "type": "play_move_sequence",
+    "title": "Gambito da Dama",
+    "description": "Jogue 1.d4 d5 2.c4 em 3 partidas.",
+    "params": { "moves": ["d4", "d5", "c4"] },
+    "target": 3,
+    "reward": 2,
+    "study": {
+      "moves": ["d4", "d5", "c4"],
+      "orientation": "w",
+      "importance": "Ataca o peão central de d5 com um peão lateral (c4). Se as pretas capturarem (...dxc4), perdem o controle do centro e você recupera o peão com vantagem de espaço.",
+      "whenToUse": "Use de brancas após 1.d4 d5 como sua arma principal para pressionar o centro e ganhar espaço na ala da dama.",
+      "keyIdea": "Pressione d5 com Nc3 e Bg5, mantendo a tensão central até o momento favorável."
+    }
+  },
+  {
+    "id": "ruy_lopez_white_2",
+    "level": "Médio",
+    "type": "play_opening_as_color",
+    "title": "Clássica Espanhola",
+    "description": "Jogue a Abertura Espanhola de brancas 2 vezes.",
+    "params": { "openingId": "ruy_lopez", "color": "white" },
+    "target": 2,
+    "reward": 2,
+    "study": {
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bb5", "a6", "Ba4"],
+      "orientation": "w",
+      "importance": "Pressiona indiretamente o peão de e5 ao ameaçar o cavalo defensor em c6, construindo vantagem estratégica de longo prazo e forte centro com c3 + d4.",
+      "whenToUse": "Use de brancas contra 1...e5 quando quiser partidas ricas em estratégia, manobras e pressão contínua.",
+      "keyIdea": "Não tenha pressa de capturar em c6; recue o bispo para a4/b3, faça roque e prepare c3 + d4."
+    }
+  },
+  {
+    "id": "combo_italian_castle",
+    "level": "Difícil",
+    "type": "combo_same_game",
+    "title": "Desenvolvimento completo",
+    "description": "Na mesma partida, jogue Abertura Italiana e faça roque curto até o lance 10.",
+    "params": { "openingId": "italian", "castleBeforeMove": 10 },
+    "target": 1,
+    "reward": 3,
+    "study": {
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "O-O"],
+      "orientation": "w",
+      "importance": "Combinar a Abertura Italiana com o roque rápido protege o rei antes que o centro se abra e coloca a torre de h1 pronta para atuar na coluna e1.",
+      "whenToUse": "Sempre que jogar a Italiana: priorize tirar cavalo e bispo e colocar o rei em segurança antes de iniciar ataques.",
+      "keyIdea": "Rei seguro primeiro (O-O), depois ataque no centro com c3 e d4."
+    }
+  },
+  {
+    "id": "combo_qg_castle",
+    "level": "Difícil",
+    "type": "combo_same_game",
+    "title": "Centro e segurança",
+    "description": "Na mesma partida, jogue Gambito da Dama e faça roque curto até o lance 10.",
+    "params": { "openingId": "queens_gambit", "castleBeforeMove": 10 },
+    "target": 1,
+    "reward": 3,
+    "study": {
+      "moves": ["d4", "d5", "c4", "e6", "Nc3", "Nf6", "Nf3", "Be7", "e3", "O-O"],
+      "orientation": "w",
+      "importance": "No Gambito da Dama, conectar o desenvolvimento de peças leves com o roque antes do lance 10 evita táticas na diagonal e1-a5 e libera as torres.",
+      "whenToUse": "Em partidas de 1.d4 d5 2.c4 em que o oponente busca contra-jogo rápido com ...Bb4+ ou ...c5.",
+      "keyIdea": "Complete o desenvolvimento da ala do rei (Nf3, Be2/Bd3, O-O) antes de abrir linhas no centro."
+    }
+  },
+  {
+    "id": "streak_sicilian_3",
+    "level": "Difícil",
+    "type": "streak",
+    "title": "Sequência siciliana",
+    "description": "Jogue 3 partidas seguidas com a Defesa Siciliana.",
+    "params": { "openingId": "sicilian" },
+    "target": 3,
+    "reward": 3,
+    "study": {
+      "moves": ["e4", "c5", "Nf3", "Nc6", "d4", "cxd4", "Nxd4"],
+      "orientation": "b",
+      "importance": "Repetir a mesma defesa em sequência fixa os padrões táticos e reduz erros na abertura por familiaridade com as casas típicas.",
+      "whenToUse": "Use quando estiver treinando repertório de pretas contra 1.e4 para consolidar memória muscular dos primeiros 6 lances.",
+      "keyIdea": "Mantenha consistência: cada partida consecutiva fortalece sua leitura das respostas das brancas."
+    }
+  },
+  {
+    "id": "streak_french_3",
+    "level": "Difícil",
+    "type": "streak",
+    "title": "Ritmo francês",
+    "description": "Jogue 3 partidas seguidas com a Defesa Francesa.",
+    "params": { "openingId": "french" },
+    "target": 3,
+    "reward": 3,
+    "study": {
+      "moves": ["e4", "e6", "d4", "d5"],
+      "orientation": "b",
+      "importance": "A Defesa Francesa cria uma cadeia sólida de peões e ensina o plano clássico de atacar a base do centro branco com ...c5 e ...f6.",
+      "whenToUse": "Use de pretas contra 1.e4 quando enfrentar jogadores agressivos e quiser travar ataques diretos em f7.",
+      "keyIdea": "Sempre ataque a cadeia de peões brancos pelo ponto d4 com ...c5 e ...Nc6."
+    }
+  }
+]
