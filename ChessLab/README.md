@@ -64,6 +64,12 @@ Em vez de competir com plataformas de jogo online, o ChessLab funciona como um *
 
 ---
 
+## Download (APK Android)
+
+- Instalável direto no repositório: [`release/app-release.apk`](release/app-release.apk)
+
+---
+
 ## Como rodar o projeto
 
 ```bash
